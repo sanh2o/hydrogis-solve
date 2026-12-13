@@ -1,0 +1,15 @@
+{
+  "id": "theis-well-function-is-exponential-integral",
+  "title": "The Theis well function is the exponential integral E1",
+  "domain_object": "Theis drawdown solution for a pumped confined aquifer",
+  "twin_object": "Heat conduction from a line source; exponential integral E1",
+  "twin_field": "Mathematical physics",
+  "mapping": "Theis (1935), helped by C. I. Lubin, took the line-source solution of heat conduction and mapped temperature to head and diffusivity to transmissivity over storativity. W(u) is E1(u). A documented, deliberate transfer: the model case for what the pipeline looks for.",
+  "references": [
+    "https://doi.org/10.1029/TR016i002p00519",
+    "https://en.wikipedia.org/wiki/Exponential_integral"
+  ],
+  "status": "documented",
+  "years": "1935",
+  "refs_checked": true
+}

@@ -1,0 +1,39 @@
+# Copy to config/config.toml on the server and edit. Secrets go in .env (never committed):
+#   OPENROUTER_API_KEY=...      (grunt model)
+#   ANTHROPIC_API_KEY=...       (only if review_provider = "anthropic"; "claude-cli" uses your Claude Code login)
+
+[project]
+name = "hydrogis-solve"
+data_dir = "data"              # state.db, raw cache (provenance), Left to Solve clone; git-ignored
+catalogue_dir = "catalogue"
+
+[github]
+login = "YOUR-GITHUB-LOGIN"    # becomes "proposer" in Left to Solve files; must be the account that submits
+repo = ""                      # e.g. "yourname/hydrogis-solve"; empty = commit locally only
+branch = "main"
+push = false                   # true = `hgs publish` pushes to your own repo (never to Left to Solve)
+
+[http]
+user_agent = "hydrogis-solve/0.1 (research crawler; contact: set-me@example.com)"
+mailto = ""                    # OpenAlex polite pool: put a real email here
+min_interval_s = 3.0           # per-host delay between requests
+timeout_s = 30
+
+[llm]
+grunt_provider = "openrouter"  # openrouter | anthropic | claude-cli | fake
+                               # no OpenRouter key: claude-cli with grunt_model = "claude-haiku-5-5"
+grunt_model = "deepseek/deepseek-chat"
+review_provider = "claude-cli" # the strong model that judges openness and repairs formal statements
+review_model = "claude-opus-5-5"
+daily_usd_cap = 1.0            # the run stops when today's logged spend reaches this
+max_items_per_run = 40
+
+[lts]
+repo_url = "https://github.com/lefttosolve2/open-math-agents.git"
+local_dir = "data/lts"
+
+[solve]
+use_docker = "auto"            # auto | true | false  (false = rlimits + unshare, weaker isolation)
+image = "python:3.12-slim"
+timeout_s = 600                # Left to Solve's limits: 10 min, 1 core, 2 GB, no network
+mem_mb = 2048

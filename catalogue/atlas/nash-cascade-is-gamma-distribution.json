@@ -1,0 +1,15 @@
+{
+  "id": "nash-cascade-is-gamma-distribution",
+  "title": "Nash's cascade of linear reservoirs gives the gamma density",
+  "domain_object": "Nash instantaneous unit hydrograph (n equal linear reservoirs in series)",
+  "twin_object": "Gamma (Erlang) distribution",
+  "twin_field": "Probability",
+  "mapping": "The outflow of n identical linear reservoirs with constant k after a unit impulse is t^(n-1) e^(-t/k) / (k^n Gamma(n)), the gamma density: the sum of n independent exponential residence times. Moment matching for Nash parameters is the method of moments for the gamma distribution.",
+  "references": [
+    "https://en.wikipedia.org/wiki/Gamma_distribution",
+    "https://en.wikipedia.org/wiki/Hydrograph"
+  ],
+  "status": "documented",
+  "years": "1957",
+  "refs_checked": true
+}

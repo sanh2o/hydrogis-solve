@@ -1,0 +1,14 @@
+{
+  "id": "muskingum-cunge-is-diffusion-wave",
+  "title": "Muskingum-Cunge routing is a numerical diffusion-wave scheme",
+  "domain_object": "Muskingum channel routing",
+  "twin_object": "Finite-difference scheme for the convection-diffusion (diffusion-wave) equation",
+  "twin_field": "Numerical analysis",
+  "mapping": "Cunge (1969) showed that the Muskingum storage equation is a finite-difference scheme for the kinematic wave whose numerical diffusion can be matched to the physical diffusion of the diffusion-wave equation, which fixes K and X from channel properties. Stability and accuracy theory for difference schemes then applies to routing.",
+  "references": [
+    "https://doi.org/10.1080/00221686909500264"
+  ],
+  "status": "documented",
+  "years": "1938/1969",
+  "refs_checked": true
+}

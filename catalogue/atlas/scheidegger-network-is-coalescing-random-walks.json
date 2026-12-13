@@ -1,0 +1,15 @@
+{
+  "id": "scheidegger-network-is-coalescing-random-walks",
+  "title": "Scheidegger's river network is a system of coalescing random walks",
+  "domain_object": "Scheidegger random drainage network",
+  "twin_object": "Coalescing random walks; scaling limit is the Brownian web",
+  "twin_field": "Probability",
+  "mapping": "Each Scheidegger drainage path is a simple random walk run downslope, and two paths merge when they meet: the network is the coalescing random walk system. Exact exponents such as Hack's 2/3 follow; its diffusive scaling limit is the Brownian web of Toth-Werner and Fontes-Isopi-Newman-Ravishankar.",
+  "references": [
+    "https://arxiv.org/abs/math/0311254",
+    "https://arxiv.org/abs/cond-mat/9808244"
+  ],
+  "status": "documented",
+  "years": "1967/2004",
+  "refs_checked": true
+}

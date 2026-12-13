@@ -1,0 +1,11 @@
+{
+  "id": "watershed-random-landscape-sle-kappa",
+  "title": "Watersheds of uncorrelated random landscapes as SLE curves",
+  "why_parked": "no machine-checkable contract: a rigorous enclosure of kappa or of the fractal dimension 1.2168 is not reachable by a sandboxed computation, and a Lean proof is far beyond reach",
+  "summary": "Daryaei, Araujo, Schrenk, Rouhani and Herrmann (PRL 109, 2012) give numerical evidence that the watershed is SLE with kappa = 1.734 +/- 0.005, the only physical example with kappa < 2; fractal dimension 1.2168 +/- 0.0005 (Fehr et al.). Proving conformal invariance is open.",
+  "references": [
+    "https://arxiv.org/abs/1206.3159",
+    "https://doi.org/10.1103/PhysRevLett.109.218701",
+    "https://arxiv.org/abs/1504.02898"
+  ]
+}

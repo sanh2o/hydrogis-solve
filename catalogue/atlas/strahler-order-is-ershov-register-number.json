@@ -1,0 +1,16 @@
+{
+  "id": "strahler-order-is-ershov-register-number",
+  "title": "Horton-Strahler stream order equals the Ershov register number",
+  "domain_object": "Horton-Strahler order of a stream network",
+  "twin_object": "Ershov number: registers needed to evaluate an expression tree",
+  "twin_field": "Compilers / analytic combinatorics",
+  "mapping": "On a binary tree the Strahler order of the root is the minimum number of registers needed to evaluate the corresponding arithmetic expression without stores (Ershov 1958). Flajolet, Raoult and Vuillemin (1979) computed its average for random trees, which gives the expected order of Shreve-random river networks: log4 of the number of sources plus a bounded oscillating term.",
+  "references": [
+    "https://doi.org/10.1029/TR038i006p00913",
+    "https://doi.org/10.1145/368892.368907",
+    "https://en.wikipedia.org/wiki/Strahler_number"
+  ],
+  "status": "documented",
+  "years": "1957/1958",
+  "refs_checked": true
+}

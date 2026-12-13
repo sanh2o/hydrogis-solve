@@ -1,0 +1,16 @@
+{
+  "id": "dem-depression-filling-priority-flood-rediscovered",
+  "title": "Priority-Flood depression filling was rediscovered several times within GIS",
+  "domain_object": "DEM depression (pit) filling",
+  "twin_object": "Priority-queue flooding, the same algorithm as morphological watershed by immersion",
+  "twin_field": "Image processing / algorithms",
+  "mapping": "Barnes, Lehman and Mulla (2014) showed that several published depression-filling and watershed-labelling methods are variants of one priority-queue algorithm, and gave the optimal O(n log n) form (O(n) for integer elevations). The same flooding idea underlies the image-processing watershed transform (Vincent and Soille 1991).",
+  "references": [
+    "https://doi.org/10.1016/j.cageo.2013.04.024",
+    "https://arxiv.org/abs/1511.04463",
+    "https://doi.org/10.1109/34.87344"
+  ],
+  "status": "documented",
+  "years": "1991/2014",
+  "refs_checked": true
+}

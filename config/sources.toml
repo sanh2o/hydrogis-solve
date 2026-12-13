@@ -1,0 +1,37 @@
+# What `hgs crawl` fetches. Add freely; keep queries narrow (signal: domain word AND an "open" word).
+# arXiv API syntax: https://info.arxiv.org/help/api/user-manual.html   OpenAlex: https://docs.openalex.org
+
+[[arxiv]]
+query = 'abs:"river network" AND (abs:conjecture OR abs:"open problem" OR abs:"remains open")'
+[[arxiv]]
+query = '(abs:Horton OR abs:Tokunaga OR abs:Strahler) AND (cat:math.PR OR cat:math.CO OR cat:cond-mat.stat-mech)'
+[[arxiv]]
+query = '(abs:"optimal channel network" OR abs:"drainage network") AND cat:cond-mat.stat-mech'
+[[arxiv]]
+query = '(abs:terrain OR abs:"polyhedral surface" OR abs:"digital elevation") AND cat:cs.CG AND (abs:open OR abs:conjecture)'
+[[arxiv]]
+query = '(abs:"map labeling" OR abs:"line simplification" OR abs:cartogram) AND cat:cs.CG'
+[[arxiv]]
+query = '(abs:watershed OR abs:"drainage divide") AND (cat:cond-mat.stat-mech OR cat:math.PR)'
+[[arxiv]]
+query = '(abs:infiltration OR abs:"Richards equation" OR abs:groundwater) AND (cat:math.AP OR cat:math-ph) AND (abs:open OR abs:conjecture OR abs:uniqueness)'
+
+[[openalex]]
+search = "river network Horton law open problem"
+filter = "from_publication_date:1995-01-01"
+[[openalex]]
+search = "hydrology unsolved mathematical problem conjecture"
+filter = "from_publication_date:2000-01-01"
+[[openalex]]
+search = "geostatistics kriging equivalent Gaussian process rediscovered"
+[[openalex]]
+search = "digital elevation model algorithm optimal complexity open question"
+[[openalex]]
+search = "optimal channel networks minimum energy exact"
+
+[[pages]]
+url = "https://topp.openproblem.net/"
+title = "The Open Problems Project (computational geometry)"
+[[pages]]
+url = "http://www.openproblemgarden.org/category/graph_theory"
+title = "Open Problem Garden: graph theory (river/drainage trees, spanning trees)"

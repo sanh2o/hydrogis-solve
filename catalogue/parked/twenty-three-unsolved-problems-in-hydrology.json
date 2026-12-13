@@ -1,0 +1,9 @@
+{
+  "id": "twenty-three-unsolved-problems-in-hydrology",
+  "title": "The 23 unsolved problems in hydrology (Bloschl et al. 2019)",
+  "why_parked": "science questions about real catchments; the settling evidence is observational, so nothing a sandbox or Lean can check. Useful as a crawl seed for sub-questions that are mathematical.",
+  "summary": "A community list of open scientific questions in hydrology (time variability, space variability, scaling, extremes, interfaces, measurement, modelling).",
+  "references": [
+    "https://doi.org/10.1080/02626667.2019.1620507"
+  ]
+}

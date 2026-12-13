@@ -1,0 +1,15 @@
+{
+  "id": "kriging-is-gaussian-process-regression",
+  "title": "Kriging is Gaussian process regression",
+  "domain_object": "Ordinary / simple kriging of groundwater heads, rainfall, ore grades",
+  "twin_object": "Gaussian process regression (BLUP, Wiener-Kolmogorov prediction)",
+  "twin_field": "Statistics / machine learning",
+  "mapping": "Simple kriging with a known covariance is the posterior mean of a Gaussian process; the kriging variance is its posterior variance; the variogram is the GP covariance re-expressed. Machine-learning tools for GP kernels, sparse approximations and hyperparameter fitting therefore transfer directly to geostatistics.",
+  "references": [
+    "https://doi.org/10.2113/gsecongeo.58.8.1246",
+    "https://gaussianprocess.org/gpml/"
+  ],
+  "status": "documented",
+  "years": "1951/1963",
+  "refs_checked": true
+}

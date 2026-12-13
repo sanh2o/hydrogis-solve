@@ -1,0 +1,15 @@
+{
+  "id": "green-ampt-solved-by-lambert-w",
+  "title": "Green-Ampt cumulative infiltration has a closed form in the Lambert W function",
+  "domain_object": "Implicit Green-Ampt infiltration equation",
+  "twin_object": "Lambert W function, branch W_-1",
+  "twin_field": "Special functions",
+  "mapping": "The implicit Green-Ampt relation between time and cumulative infiltration is solved exactly by the W_-1 branch of the Lambert W function (Barry, Parlange and coworkers). Iterative solvers in hydrological models can be replaced by W evaluations, and approximations to W give infiltration approximations and back.",
+  "references": [
+    "https://doi.org/10.1016/j.advwatres.2005.03.010",
+    "https://en.wikipedia.org/wiki/Lambert_W_function"
+  ],
+  "status": "documented",
+  "years": "1911/2002",
+  "refs_checked": true
+}

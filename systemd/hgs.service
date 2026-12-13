@@ -1,0 +1,11 @@
+[Unit]
+Description=hydrogis-solve pipeline run
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=%i
+WorkingDirectory=/path/to/hydrogis-solve
+ExecStart=/path/to/hydrogis-solve/scripts/run_weekly.sh
+TimeoutStartSec=6h
+Nice=10

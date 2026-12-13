@@ -1,0 +1,15 @@
+{
+  "id": "horton-bifurcation-ratio-four-is-random-tree-statistics",
+  "title": "Horton's bifurcation ratio near 4 is a property of random trees",
+  "domain_object": "Horton law of stream numbers with ratio about 4",
+  "twin_object": "Strahler statistics of uniformly random binary trees",
+  "twin_field": "Combinatorics",
+  "mapping": "Shreve's topologically random networks give a bifurcation ratio tending to 4 with no geomorphic input; Kirchner (1993) argued Horton's laws are statistically inevitable for most branching networks. The mathematics is the Strahler-number theory of random binary trees, shared with the Ershov-number entry above.",
+  "references": [
+    "https://doi.org/10.1086/627137",
+    "https://doi.org/10.1214/19-PS331"
+  ],
+  "status": "documented",
+  "years": "1966/1993",
+  "refs_checked": true
+}

@@ -1,0 +1,15 @@
+{
+  "id": "thiessen-polygons-are-voronoi-cells",
+  "title": "Thiessen rainfall polygons are Voronoi cells",
+  "domain_object": "Thiessen polygons (areal rainfall weighting from gauges)",
+  "twin_object": "Voronoi diagram / Dirichlet tessellation",
+  "twin_field": "Computational geometry",
+  "mapping": "Thiessen (1911) assigned each point of a basin to its nearest rain gauge to weight gauge totals. The regions are exactly the Voronoi cells of the gauge set (Voronoi 1908, Dirichlet 1850). Consequence: every Voronoi result (O(n log n) construction, Delaunay duality, natural-neighbour interpolation) applies to gauge networks unchanged.",
+  "references": [
+    "https://en.wikipedia.org/wiki/Voronoi_diagram",
+    "https://doi.org/10.1515/crll.1908.134.198"
+  ],
+  "status": "documented",
+  "years": "1850/1908/1911",
+  "refs_checked": true
+}

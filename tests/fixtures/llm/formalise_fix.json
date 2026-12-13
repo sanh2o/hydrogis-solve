@@ -1,0 +1,4 @@
+{"record": {"id": "toy-drainage-model-tokunaga-ratio", "title": "Exact Tokunaga ratio of a toy drainage model",
+ "statement": "Let a toy drainage model be the random binary tree defined in the fixture source. Define Horton-Strahler orders as usual. **Question.** What is the exact Tokunaga ratio?",
+ "why_open": "The fixture source says there are no analytic results for the Tokunaga ratio of this model.",
+ "references": ["https://arxiv.org/abs/cond-mat/9808244"], "fields": ["Probability"], "proposer": "YOUR-GITHUB-LOGIN"}}

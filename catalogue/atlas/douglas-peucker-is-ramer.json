@@ -1,0 +1,15 @@
+{
+  "id": "douglas-peucker-is-ramer",
+  "title": "Douglas-Peucker line simplification is Ramer's algorithm",
+  "domain_object": "Douglas-Peucker cartographic line generalisation",
+  "twin_object": "Ramer's polygonal approximation (pattern recognition)",
+  "twin_field": "Computer vision",
+  "mapping": "Douglas and Peucker (1973, Canadian Cartographer) and Ramer (1972, Computer Graphics and Image Processing) published the same recursive farthest-point split within about a year. Worst-case and Hershberger-Snoeyink O(n log n) analyses apply to both names.",
+  "references": [
+    "https://doi.org/10.3138/FM57-6770-U75U-7727",
+    "https://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm"
+  ],
+  "status": "documented",
+  "years": "1972/1973",
+  "refs_checked": true
+}

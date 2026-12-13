@@ -1,0 +1,15 @@
+{
+  "id": "unit-hydrograph-is-lti-impulse-response",
+  "title": "The unit hydrograph is the impulse response of a linear time-invariant system",
+  "domain_object": "Sherman's unit hydrograph",
+  "twin_object": "Impulse response and convolution of LTI systems",
+  "twin_field": "Signal processing / control",
+  "mapping": "Sherman (1932) assumed proportionality and superposition of direct runoff and time invariance of the basin response. Those are exactly the LTI axioms; the unit hydrograph is the impulse response and storm runoff is its convolution with effective rainfall. Deconvolution, transfer-function identification and stability results from control theory apply.",
+  "references": [
+    "https://en.wikipedia.org/wiki/Unit_hydrograph",
+    "https://en.wikipedia.org/wiki/Linear_time-invariant_system"
+  ],
+  "status": "documented",
+  "years": "1932",
+  "refs_checked": true
+}

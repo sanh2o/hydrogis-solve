@@ -1,0 +1,9 @@
+[Unit]
+Description=Weekly hydrogis-solve run (Sunday 03:17 server time)
+
+[Timer]
+OnCalendar=Sun *-*-* 03:17:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

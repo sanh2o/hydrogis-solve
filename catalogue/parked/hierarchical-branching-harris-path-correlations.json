@@ -1,0 +1,9 @@
+{
+  "id": "hierarchical-branching-harris-path-correlations",
+  "title": "Correlation structure of the Harris path of the hierarchical branching process",
+  "why_parked": "stated as 'describe' rather than a yes/no question or a quantity; needs a sharper formulation first",
+  "summary": "Kovchegov and Zaliapin (arXiv 1608.05032, Section 7) ask for the correlation structure of the Harris path of self-similar hierarchical branching processes and for a continuum limit preserving self-similarity. A sharpened sub-question (for example a specific covariance at lag one) could pass.",
+  "references": [
+    "https://arxiv.org/abs/1608.05032"
+  ]
+}
